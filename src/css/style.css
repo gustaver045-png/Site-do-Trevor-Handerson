@@ -1,0 +1,70 @@
+body{
+    background-image: url(../img/fundo.png);
+    background-repeat: no-repeat;
+    width: 1800px;
+}
+
+.logo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 120px;
+    margin-left: 470px;
+}
+
+.logo-ccp{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: white;
+    padding: 30px;
+    margin-left: 900px;
+    margin-top: -80px;
+}
+
+.criadores{
+    color: white;
+    margin-left: 500px; 
+    padding: 20px;
+    align-items: center;
+}
+.inicial{
+    width: 900px;
+    height: 450px;
+    background-color: black;
+    color: white;
+    border: 8px solid red;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 450px;
+}
+
+.creatures{
+    width: 300px;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 120px;
+    margin-left: 400px;
+    gap: 400px;  
+}
+
+.name{
+    display: flex;
+    flex-direction: column;
+    margin-left: 70px;
+}
+
+.fotos{
+    border: 10px solid wheat;
+    border-radius: 180px;
+    transition: .3 ease-in-out;
+    filter: grayscale(30);
+}
+
+.fotos:hover{
+    filter: grayscale(0);
+    border: 3px solid white;
+    cursor: pointer;
+}
