@@ -1,0 +1,132 @@
+@media(max-width:624px){
+
+.fundo{
+    width: 1500px;
+    height: 1400px;
+}
+
+.logo-ccp{
+    width: 120px;
+    margin-left: 130px;
+}
+
+.titulo{
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.inicial{
+    width: 260px;
+    height: 160px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+   margin-top: 190px;
+}
+
+.paragrafo{
+    font-size: 16px;
+}
+
+.foty{
+    align-items: center;
+    width: 500vh;
+}
+
+.text{
+    width: 430px;
+    height: 150px;
+    margin-left: 50px;
+}
+
+.paragrafh{
+    font-size: 10px;
+    margin-left: 50px;
+    padding: 12px;
+    align-items: center;
+}
+
+.imagem{
+    width: 150px;
+    height: 170px;
+    margin-left: 30px;
+    margin-top: -430px;
+}
+
+.imagen{
+      width: 150px;
+    height: 170px;
+    margin-left: 30px;
+    margin-top: 10px;
+}
+
+.taxt{
+     width: 430px;
+    height: 150px;
+    margin-left: 50px;
+}
+}
+
+@media(min-width:625px) and (max-width:1200px){
+
+.fundo{
+    width: 1200px;
+    height: 1500px;
+}
+.logo-ccp{
+    display: none;
+}
+
+.titulo{
+    font-size: 12px;
+    margin-top: 0px;
+}
+
+.inicial{
+    width: 400px;
+    height: 50px;
+    margin-left: -550px;
+}
+
+.paragrafo{
+    font-size: 15px;
+}
+
+.imagem{
+    width: 130px;
+    margin-left: -200px;
+    margin-top: 400px;
+    align-items: center;
+}
+
+.text{
+    height: 300px;
+    margin-left: -450px;
+    align-self: center;
+    margin-top: -20px;
+}
+
+.paragrafh{
+    font-size: 14px;
+}
+
+.imagen{
+    width: 130px;
+    margin-top: -453px;
+    margin-left: 200px;
+    align-items: center;
+}
+
+.taxt{
+     height: 300px;
+    margin-left: 400px;
+    align-self: center;
+    margin-top: -30px;
+}
+
+.paragrafhf{
+    font-size: 14px;
+}
+}

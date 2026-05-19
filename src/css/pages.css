@@ -1,0 +1,127 @@
+.fundo{
+    background-image: url(../img/fundo.png);
+    background-repeat: no-repeat;
+    position: fixed;
+    height: 1900px;
+    width: 2000px;
+    z-index: -1;
+}
+
+.logo-ccp{
+    width: 250px;
+
+}
+
+.titulo{
+   color: red;
+   font-size: 100px;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   margin-top: -200px;
+}
+
+.criadores{
+    display: flex;
+    flex-direction: column;
+    color: white;
+}
+
+.criador{
+    font-size: 40px;
+    flex-direction: column;
+    padding: 12px;   
+}
+
+.title{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 46px;
+    padding: 40px;
+}
+
+.paragrafo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 30px;
+    padding: 21px;
+}
+
+.texto{
+    display: flex;
+    flex-direction: column;
+    border: 5px solid red;
+    width: 800px;
+    height: 500px;
+    background-color: black;
+    color: white;
+    margin-left: 550px;
+    margin-top: 40px;
+}
+
+.imagens{
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    padding: 70px; 
+}
+
+.foty{
+    color: white;
+    font-size: 20px;
+    display: flex;
+    flex-direction: column;
+    width: 141px;
+    padding: 12px; 
+    gap: 40px;
+}
+
+.imagem{
+    width: 400px;
+    margin-left: -500px;
+    background-color: black ;
+    border: 7px solid rgb(119, 45, 45);
+}
+
+.text{
+    width: 300px;
+    height: 210px;
+   display: flex; 
+   flex-direction: column;
+   margin-left: -450px;
+   background-color: black;
+   border: 7px solid rgb(119, 45, 45);
+   padding: 21px;
+   font-size: 14px;
+}
+
+.imagen{
+    width: 400px;
+    margin-left: 290px;
+    margin-top: -670px;
+    background-color: black ;
+    border: 7px solid rgb(119, 45, 45);
+}
+
+.taxt{
+     width: 300px;
+    height: 210px;
+   display: flex; 
+   flex-direction: column;
+   margin-left: 300px;
+   margin-top: -6px;
+   background-color: black;
+   border: 7px solid rgb(119, 45, 45);
+   padding: 31px;
+   font-size: 16px;
+}
+
+.paragrafhf{
+    font-size: 10px;
+}
+
+.paragrafh{
+    font-size: 12px;
+}
